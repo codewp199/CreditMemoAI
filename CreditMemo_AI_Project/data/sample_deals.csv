@@ -1,0 +1,5 @@
+deal_name,sector,sponsor,investment_amount_m,expected_irr,debt_to_equity,dscr,term_years,region,risk_level,summary
+SolarBridge Community Energy,Renewable Energy,SolarBridge Partners,18.5,0.112,1.65,1.42,7,Midwest,Medium,Community solar portfolio with contracted offtake agreements and moderate construction exposure.
+RiverOak Affordable Housing,Affordable Housing,RiverOak Development,24.0,0.096,1.9,1.31,10,South,Medium,Affordable housing tax credit development with stable demand and permitting sensitivity.
+MetroGrid Battery Storage,Energy Storage,MetroGrid Capital,31.2,0.128,2.15,1.18,8,West,High,Battery storage project with strong market demand but higher merchant price exposure.
+HarborWorks Infrastructure Fund,Infrastructure,HarborWorks Advisors,16.8,0.087,1.25,1.62,6,Northeast,Low,Infrastructure upgrade portfolio with contracted revenues and conservative leverage profile.
